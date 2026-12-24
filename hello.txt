@@ -1,3 +1,4 @@
 ﻿My first Git practice
 Line two: learning Git day by day
 Line three: diff shows my changes
+Line four: finally a real text diff!
