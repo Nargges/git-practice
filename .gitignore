@@ -1,0 +1,4 @@
+﻿*.exe
+--pycache--/
+*.pdf
+DS_Store
