@@ -8,3 +8,4 @@ A hands-on repo for learning Git and GitHub basics.
 - git diff and git show
 - git remote, push and pull
 - Writing files with UTF-8 encoding
+- git pull and clone
