@@ -1,4 +1,4 @@
 ﻿*.exe
---pycache--/
+__pycache__/
 *.pdf
-DS_Store
+.DS_Store
